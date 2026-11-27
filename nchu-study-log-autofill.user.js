@@ -22,7 +22,7 @@
     neededDays: 4,             // 需要幾個工作天
     needMode: 'month',         // 'month' = 每個月各需要 neededDays 天；'total' = 整段範圍合計 neededDays 天
     excludeDates: '',          // 額外要排除的日期（西元 yyyy-mm-dd，逗號分隔），例如國定假日、補假
-    work: '協助資料整理、資料標記',
+    work: '協助計畫執行',
     schno: '115RB004',
     delayAfterSubmitMs: 1800,
     delayBeforeSubmitMs: 300,
